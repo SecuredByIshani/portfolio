@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishani — CS Student & Builder</title>
+  <meta name="description" content="Ishani — Computer Science student building software that blends logic with creativity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">Ishani <span class="logo-dot">✦</span></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-social">
+      <a href="https://github.com/SecuredByIshani" target="_blank" rel="noopener" aria-label="GitHub" class="social-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M12 0C5.37 0 0 5.5 0 12.3c0 5.43 3.44 10.04 8.21 11.67.6.12.82-.27.82-.6 0-.29-.01-1.27-.02-2.3-3.34.74-4.04-1.5-4.04-1.5-.55-1.42-1.34-1.8-1.34-1.8-1.09-.76.08-.74.08-.74 1.21.09 1.85 1.27 1.85 1.27 1.07 1.87 2.81 1.33 3.5 1.02.11-.79.42-1.33.76-1.64-2.66-.31-5.47-1.36-5.47-6.04 0-1.33.46-2.42 1.23-3.27-.12-.31-.53-1.57.12-3.27 0 0 1-.33 3.3 1.25a11.3 11.3 0 0 1 6 0c2.3-1.58 3.3-1.25 3.3-1.25.65 1.7.24 2.96.12 3.27.77.85 1.23 1.94 1.23 3.27 0 4.69-2.81 5.73-5.49 6.03.43.38.81 1.12.81 2.27 0 1.64-.02 2.96-.02 3.36 0 .33.22.72.83.6A12.32 12.32 0 0 0 24 12.3C24 5.5 18.63 0 12 0Z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/ishani-prajapati-749619344" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0ZM7.27 20.1H3.65V9.24h3.62V20.1ZM5.46 7.76a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM20.34 20.1h-3.61v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96v5.7H9.1V9.24h3.47v1.5h.05c.48-.91 1.67-1.87 3.44-1.87 3.68 0 4.36 2.42 4.36 5.57v5.66Z"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <canvas class="particle-canvas" id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <!-- LEFT: Text -->
+    <div class="hero-text">
+      <p class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Hi, I'm Ishani ✨
+      </p>
+      <h1 class="hero-heading">
+        I build software<br>that blends<br><em>logic with creativity.</em>
+      </h1>
+      <p class="hero-sub">
+        Computer Science student passionate about software engineering, problem solving, and building meaningful digital products — usually while balancing DSA, debugging, and way too many open tabs.
+      </p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">View Projects <span class="btn-arrow">→</span></a>
+        <a href="resume.pdf" class="btn-ghost" download>Resume <span class="btn-icon">↓</span></a>
+        <a href="#contact" class="btn-ghost">Contact Me</a>
+      </div>
+    </div>
+
+    <!-- RIGHT: Glass tech cards -->
+    <div class="hero-cards" aria-hidden="true">
+
+      <!-- Code editor card -->
+      <div class="glass-card editor-card">
+        <div class="editor-titlebar">
+          <div class="editor-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <span class="editor-filename">ishani.cpp</span>
+          <span class="editor-lang">C++ &nbsp;▾</span>
+        </div>
+        <div class="editor-body">
+          <div class="code-line"><span class="ln">1</span><span class="kw">#include</span> <span class="str">&lt;bits/stdc++.h&gt;</span></div>
+          <div class="code-line"><span class="ln">2</span><span class="kw">using namespace</span> <span class="type">std</span>;</div>
+          <div class="code-line empty"><span class="ln">3</span></div>
+          <div class="code-line"><span class="ln">4</span><span class="type">int</span> <span class="fn">main</span>() {</div>
+          <div class="code-line"><span class="ln">5</span>&nbsp;&nbsp;<span class="type">vector</span>&lt;<span class="type">string</span>&gt; currentFocus = {</div>
+          <div class="code-line"><span class="ln">6</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Solving LeetCode"</span>,</div>
+          <div class="code-line"><span class="ln">7</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Building full-stack apps"</span>,</div>
+          <div class="code-line"><span class="ln">8</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"Writing cleaner code"</span></div>
+          <div class="code-line"><span class="ln">9</span>&nbsp;&nbsp;};</div>
+          <div class="code-line empty"><span class="ln">10</span></div>
+          <div class="code-line"><span class="ln">11</span>&nbsp;&nbsp;<span class="kw">for</span> (<span class="kw">auto</span> goal : currentFocus) {</div>
+          <div class="code-line"><span class="ln">12</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="type">cout</span> &lt;&lt; <span class="str">"Working on: "</span> &lt;&lt; goal;</div>
+          <div class="code-line"><span class="ln">13</span>&nbsp;&nbsp;}</div>
+          <div class="code-line"><span class="ln">14</span>&nbsp;&nbsp;<span class="kw">return</span> <span class="num">0</span>;<span class="cursor-blink">▌</span></div>
+          <div class="code-line"><span class="ln">15</span>}</div>
+        </div>
+      </div>
+
+      <!-- Mini status pill -->
+      <div class="glass-badge badge-status">
+        <span class="status-dot"></span>
+        <span class="status-text">Open to Internships</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Stats strip -->
+  <div class="hero-stats" aria-hidden="true">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-num" data-count="300" data-suffix="+">300+</span>
+        <span class="stat-label">DSA Problems Solved</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="8" data-suffix="+">8+</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-count="3" data-suffix="+">3+</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+      <div class="stat-divider"></div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll to explore</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section about" id="about">
+  <div class="container">
+    <p class="section-label reveal">About</p>
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <h2 class="section-heading">
+          A builder at heart,<br>a student by day.
+        </h2>
+      </div>
+      <div class="about-right reveal">
+        <p>
+          I'm a third-year Computer Science student at Ahmedabad University who enjoys solving problems and building software that feels both functional and thoughtful.
+        </p>
+        <p>
+          I build software with a strong focus on backend development, problem solving, and writing clean, reliable code. I enjoy understanding how systems work under the hood and turning complex problems into practical solutions.
+        </p>
+        <p>
+          Right now I'm focused on strengthening my problem-solving skills, improving my development workflow, and becoming the kind of engineer who writes clean, reliable code.
+        </p>
+        <p>
+          Outside coding, I enjoy blending technical thinking with creativity — whether that's designing interfaces, sketching ideas, or turning late-night curiosity into projects.
+        </p>
+        <div class="about-tags">
+          <span>Software Engineer</span>
+          <span>Backend-Leaning</span>
+          <span>DSA Learner</span>
+          <span>Problem Solver</span>
+          <span>GSSoC Contributor</span>
+          <span>AWS Academy Trained</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section skills" id="skills">
+  <div class="container">
+    <p class="section-label reveal">Skills</p>
+    <h2 class="section-heading reveal">The toolkit so far.</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <h3 class="skill-card-title">Comfortable With</h3>
+        <div class="skill-pills">
+          <span>C</span><span>C++</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Git & GitHub</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3 class="skill-card-title">Core CS</h3>
+        <div class="skill-pills">
+          <span>Data Structures</span><span>Algorithms</span><span>OOP</span><span>Problem Solving</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3 class="skill-card-title">Currently Learning / Exploring</h3>
+        <div class="skill-pills">
+          <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>TailwindCSS</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h3 class="skill-card-title">Also Exploring</h3>
+        <div class="skill-pills">
+          <span>TypeScript</span><span>REST APIs</span><span>System Design Basics</span><span>AWS</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tech strip -->
+    <div class="tech-strip reveal">
+      <div class="strip-inner">
+        <span>C++</span><span>•</span>
+        <span>JavaScript</span><span>•</span>
+        <span>TypeScript</span><span>•</span>
+        <span>React</span><span>•</span>
+        <span>Node.js</span><span>•</span>
+        <span>DSA</span><span>•</span>
+        <span>OOP</span><span>•</span>
+        <span>MongoDB</span><span>•</span>
+        <span>Git</span><span>•</span>
+        <span>AWS</span><span>•</span>
+        <span>GSSoC</span><span>•</span>
+        <!-- duplicate for infinite scroll -->
+        <span>C++</span><span>•</span>
+        <span>JavaScript</span><span>•</span>
+        <span>TypeScript</span><span>•</span>
+        <span>React</span><span>•</span>
+        <span>Node.js</span><span>•</span>
+        <span>DSA</span><span>•</span>
+        <span>OOP</span><span>•</span>
+        <span>MongoDB</span><span>•</span>
+        <span>Git</span><span>•</span>
+        <span>AWS</span><span>•</span>
+        <span>GSSoC</span><span>•</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ACHIEVEMENTS ===== -->
+<section class="section achievements" id="achievements">
+  <div class="container">
+    <p class="section-label reveal">Achievements</p>
+    <h2 class="section-heading reveal">Milestones along the way.</h2>
+
+    <div class="bento-grid">
+      <div class="bento-card bento-large reveal">
+        <span class="bento-icon">∞</span>
+        <span class="bento-num" data-count="300" data-suffix="+">300+</span>
+        <h3 class="bento-title">DSA Problems Solved</h3>
+        <p class="bento-desc">Consistent practice across arrays, trees, graphs, and dynamic programming — building genuine problem-solving instincts, not just pattern memorization.</p>
+      </div>
+
+      <div class="bento-card reveal">
+        <span class="bento-icon">✦</span>
+        <h3 class="bento-title">GSSoC Contributor</h3>
+        <p class="bento-desc">Ranked in the Top 3% among 43,000+ contributors in GirlScript Summer of Code 2026, with 9 merged pull requests across 3 open-source projects, contributing bug fixes and UI improvements.</p>
+      </div>
+
+      <div class="bento-card reveal">
+        <span class="bento-icon">☁</span>
+        <h3 class="bento-title">AWS Academy Data Engineering Trained</h3>
+        <p class="bento-desc">Completed AWS Academy Data Engineering training with hands-on exposure to cloud data pipelines, storage systems, and modern data engineering concepts.</p>
+      </div>
+
+      <div class="bento-card bento-wide reveal">
+        <span class="bento-icon">🏆</span>
+        <h3 class="bento-title">Hackathons & Certifications</h3>
+        <p class="bento-desc">AWS Academy Data Engineering certified, with hands-on hackathon and workshop experience building under real time constraints.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section projects" id="projects">
+  <div class="container">
+    <p class="section-label reveal">Projects</p>
+    <h2 class="section-heading reveal">Things I've built.</h2>
+
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-mock mock-career">
+          <div class="mock-browser-bar">
+            <span class="mock-dot mock-dot-r"></span>
+            <span class="mock-dot mock-dot-y"></span>
+            <span class="mock-dot mock-dot-g"></span>
+            <span class="mock-url">redaction-tool.app</span>
+          </div>
+          <div class="mock-body mock-career-body">
+            <div class="mock-cp-analytics">
+              <div class="mock-cp-card"><span class="mock-cp-num"></span><span class="mock-cp-label"></span></div>
+              <div class="mock-cp-card"><span class="mock-cp-num"></span><span class="mock-cp-label"></span></div>
+              <div class="mock-cp-card"><span class="mock-cp-num"></span><span class="mock-cp-label"></span></div>
+            </div>
+            <div class="mock-cp-board">
+              <div class="mock-cp-col">
+                <span class="mock-cp-col-title"></span>
+                <div class="mock-cp-chip"></div>
+                <div class="mock-cp-chip"></div>
+              </div>
+              <div class="mock-cp-col">
+                <span class="mock-cp-col-title"></span>
+                <div class="mock-cp-chip"></div>
+              </div>
+              <div class="mock-cp-col">
+                <span class="mock-cp-col-title"></span>
+                <div class="mock-cp-chip mock-cp-chip-accent"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Leak Simulation &amp; Redaction Tool</h3>
+          <p>Built a privacy-focused document sanitization tool that detects sensitive information such as emails, phone numbers, IDs, and hidden file metadata. Demonstrates why visual redaction alone is insecure by exposing potential data leaks through metadata and improper masking — combining secure redaction logic with real PDF processing to solve a real-world privacy problem.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Flask</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Regex</span><span>PDF Processing</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/SecuredByIshani" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-mock mock-spectrax">
+          <div class="mock-browser-bar">
+            <span class="mock-dot mock-dot-r"></span>
+            <span class="mock-dot mock-dot-y"></span>
+            <span class="mock-dot mock-dot-g"></span>
+            <span class="mock-url">healthskill.app</span>
+          </div>
+          <div class="mock-body mock-spectrax-body">
+            <div class="mock-sx-nav">
+              <span class="mock-sx-logo"></span>
+              <span class="mock-sx-navlink"></span>
+              <span class="mock-sx-navlink"></span>
+              <span class="mock-sx-navbtn"></span>
+            </div>
+            <div class="mock-sx-hero">
+              <span class="mock-sx-title"></span>
+              <span class="mock-sx-sub"></span>
+            </div>
+            <div class="mock-sx-components">
+              <div class="mock-sx-chip"></div>
+              <div class="mock-sx-chip"></div>
+              <div class="mock-sx-chip"></div>
+              <div class="mock-sx-chip"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Health Skill <span style="color:var(--text-muted); font-weight:500;">— Team Project</span></h3>
+          <p>Contributed to a full-stack healthcare skill assessment platform with secure authentication, quiz-based evaluations, admin dashboards, and analytics, built collaboratively with a team. Worked on scalable frontend/backend features and improving overall user experience.</p>
+          <div class="project-tags">
+            <span>React</span><span>TypeScript</span><span>Node.js</span><span>Express.js</span><span>Tailwind CSS</span><span>JWT</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/SecuredByIshani/health-skill" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://health-skill.vercel.app" target="_blank" rel="noopener">Live Demo →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-mock mock-github">
+          <div class="mock-browser-bar">
+            <span class="mock-dot mock-dot-r"></span>
+            <span class="mock-dot mock-dot-y"></span>
+            <span class="mock-dot mock-dot-g"></span>
+            <span class="mock-url">github-finder.app</span>
+          </div>
+          <div class="mock-body mock-github-body">
+            <div class="mock-gh-search">
+              <span class="mock-gh-search-icon">⌕</span>
+              <span class="mock-gh-search-text">SecuredByIshani</span>
+            </div>
+            <div class="mock-gh-profile">
+              <div class="mock-gh-avatar"></div>
+              <div class="mock-gh-info">
+                <span class="mock-gh-name"></span>
+                <span class="mock-gh-handle"></span>
+              </div>
+            </div>
+            <div class="mock-gh-stats">
+              <div class="mock-gh-stat"><span class="mock-gh-num"></span><span class="mock-gh-label"></span></div>
+              <div class="mock-gh-stat"><span class="mock-gh-num"></span><span class="mock-gh-label"></span></div>
+              <div class="mock-gh-stat"><span class="mock-gh-num"></span><span class="mock-gh-label"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>GitHub Profile Finder</h3>
+          <p>Built an interactive web application that fetches and displays GitHub user profiles using the GitHub API. Implemented dynamic search, repository insights, graceful error handling, and a responsive UI for a smooth user experience with real-time async data fetching.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/SecuredByIshani/github-profile-finder" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://github-profile-finder-pink-one.vercel.app/" target="_blank" rel="noopener">Live Demo →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-mock mock-portfolio">
+          <div class="mock-browser-bar">
+            <span class="mock-dot mock-dot-r"></span>
+            <span class="mock-dot mock-dot-y"></span>
+            <span class="mock-dot mock-dot-g"></span>
+            <span class="mock-url">ishani.dev</span>
+          </div>
+          <div class="mock-body mock-portfolio-body">
+            <div class="mock-pf-heading">
+              <span class="mock-pf-line mock-pf-line-1"></span>
+              <span class="mock-pf-line mock-pf-line-2"></span>
+            </div>
+            <div class="mock-pf-card"></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Personal Portfolio Website</h3>
+          <p>Designed and developed this portfolio from scratch using vanilla HTML, CSS, and JavaScript, focusing on smooth animations, responsive layouts, and polished UI interactions.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/SecuredByIshani" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Open Source highlight -->
+    <div class="reveal" style="margin-top:2.5rem; text-align:center;">
+      <p style="color:var(--text-muted); font-size:0.92rem; max-width:520px; margin:0 auto 1rem;">
+        Also contributed to open source as part of <strong style="color:var(--text-secondary);">GirlScript Summer of Code 2026 (GSSoC)</strong> — worked on bug fixes and UI improvements in a multi-project web repository.
+        <a href="https://github.com/SecuredByIshani" target="_blank" rel="noopener" style="color:var(--accent); margin-left:0.3rem;">See GitHub →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <p class="section-label reveal">Contact</p>
+    <h2 class="section-heading reveal">Let's build something together.</h2>
+    <p class="contact-sub reveal">
+      Have a project, an opportunity, or just want to talk code and creativity? I'd love to hear from you.
+    </p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="mailto:your-email-here@gmail.com" class="contact-link">
+          <span class="contact-icon-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M1.5 4.5h21a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 0 18V6a1.5 1.5 0 0 1 1.5-1.5Zm.6 2 9.4 6.6a.9.9 0 0 0 1 0l9.4-6.6H2.1ZM2 7.9V17h20V7.9l-9.06 6.36a2.4 2.4 0 0 1-2.74 0L2 7.9Z"/></svg>
+          </span>
+          ishani.prajapati.2006@gmail.com
+        </a>
+        <a href="https://github.com/SecuredByIshani" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-icon-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.5 0 12.3c0 5.43 3.44 10.04 8.21 11.67.6.12.82-.27.82-.6 0-.29-.01-1.27-.02-2.3-3.34.74-4.04-1.5-4.04-1.5-.55-1.42-1.34-1.8-1.34-1.8-1.09-.76.08-.74.08-.74 1.21.09 1.85 1.27 1.85 1.27 1.07 1.87 2.81 1.33 3.5 1.02.11-.79.42-1.33.76-1.64-2.66-.31-5.47-1.36-5.47-6.04 0-1.33.46-2.42 1.23-3.27-.12-.31-.53-1.57.12-3.27 0 0 1-.33 3.3 1.25a11.3 11.3 0 0 1 6 0c2.3-1.58 3.3-1.25 3.3-1.25.65 1.7.24 2.96.12 3.27.77.85 1.23 1.94 1.23 3.27 0 4.69-2.81 5.73-5.49 6.03.43.38.81 1.12.81 2.27 0 1.64-.02 2.96-.02 3.36 0 .33.22.72.83.6A12.32 12.32 0 0 0 24 12.3C24 5.5 18.63 0 12 0Z"/></svg>
+          </span>
+          github.com/SecuredByIshani
+        </a>
+        <a href="https://www.linkedin.com/in/ishani-prajapati-749619344" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-icon-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0ZM7.27 20.1H3.65V9.24h3.62V20.1ZM5.46 7.76a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM20.34 20.1h-3.61v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96v5.7H9.1V9.24h3.47v1.5h.05c.48-.91 1.67-1.87 3.44-1.87 3.68 0 4.36 2.42 4.36 5.57v5.66Z"/></svg>
+          </span>
+          www.linkedin.com/in/ishani-prajapati-749619344
+        </a>
+      </div>
+
+      <form class="contact-form reveal"
+        id="contactForm"
+        action="https://formspree.io/f/xbdvzodg"
+        method="POST"
+        novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="What's on your mind?" required></textarea>
+        </div>
+        <input type="hidden" name="_next" value="https://your-portfolio-url.com/thank-you">
+        <button type="submit" class="btn-primary form-submit">Send Message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="footer-logo">Ishani ✦</span>
+    <p>Designed &amp; built by Ishani — 2026</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
